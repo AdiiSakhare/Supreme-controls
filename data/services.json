@@ -1,0 +1,44 @@
+[
+  {
+    "id": "industrial-automation",
+    "title": "Industrial Automation",
+    "shortDesc": "End-to-end automation systems for manufacturing and process plants — from concept to commissioning.",
+    "href": "pages/services/industrial-automation.html",
+    "icon": "assets/icons/services/industrial-automation.svg"
+  },
+  {
+    "id": "plc-scada",
+    "title": "PLC & SCADA Solutions",
+    "shortDesc": "Custom PLC programming, SCADA system design and integration for complete process visibility and control.",
+    "href": "pages/services/plc-scada-solutions.html",
+    "icon": "assets/icons/services/plc-scada.svg"
+  },
+  {
+    "id": "automation-consultancy",
+    "title": "Automation Consultancy",
+    "shortDesc": "Expert guidance on automation strategy, technology selection, and implementation planning.",
+    "href": "pages/services/automation-consultancy.html",
+    "icon": "assets/icons/services/consultancy.svg"
+  },
+  {
+    "id": "security-solutions",
+    "title": "Security Solutions",
+    "shortDesc": "Integrated security systems including surveillance, access control, and perimeter protection for industrial sites.",
+    "href": "pages/services/security-solutions.html",
+    "icon": "assets/icons/services/security.svg"
+  },
+  {
+    "id": "smart-infrastructure",
+    "title": "Smart Infrastructure",
+    "shortDesc": "Intelligent building and infrastructure automation — energy management, BMS, and smart controls.",
+    "href": "pages/services/smart-infrastructure.html",
+    "icon": "assets/icons/services/smart-infrastructure.svg"
+  },
+  {
+    "id": "engineering-services",
+    "title": "Engineering Services",
+    "shortDesc": "Turnkey engineering project execution — detailed design, procurement, installation, testing, and handover.",
+    "href": "pages/services/engineering-services.html",
+    "icon": "assets/icons/services/engineering.svg"
+  }
+]

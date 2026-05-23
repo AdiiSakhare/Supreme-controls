@@ -1,0 +1,319 @@
+/* ============================================================
+   SUPREME CONTROLS — ABOUT PAGE
+   Page-specific styles for about.html
+   ============================================================ */
+
+/* ── Page hero modifier ───────────────────────────────────── */
+.hero--page {
+  min-height: 65vh;
+  align-items: flex-end;
+}
+
+/* ── Company story ────────────────────────────────────────── */
+.about-story__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-20);
+  align-items: start;
+  margin-bottom: var(--space-20);
+}
+
+.about-story__left .h2 {
+  margin-top: var(--space-6);
+  max-width: 18ch;
+}
+
+/* ── Milestone strip ──────────────────────────────────────── */
+.about-milestones {
+  display: flex;
+  gap: 0;
+  border-top: 1px solid var(--color-zinc-200);
+  border-bottom: 1px solid var(--color-zinc-200);
+}
+
+.about-milestone {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-8) var(--space-6);
+  border-right: 1px solid var(--color-zinc-200);
+}
+
+.about-milestone:first-child {
+  padding-left: 0;
+}
+
+.about-milestone:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.about-milestone__year {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
+  line-height: 1;
+}
+
+.about-milestone__label {
+  font-size: var(--text-xs);
+  color: var(--color-zinc-500);
+  line-height: var(--leading-normal);
+}
+
+/* ── Mission & Vision ─────────────────────────────────────── */
+.mv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+}
+
+.mv-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-zinc-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.mv-card__icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-brand-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-brand);
+  flex-shrink: 0;
+}
+
+.mv-card__heading {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-zinc-900);
+  line-height: var(--leading-snug);
+}
+
+.mv-card__text {
+  font-size: var(--text-base);
+  color: var(--color-zinc-600);
+  line-height: var(--leading-relaxed);
+}
+
+/* ── Core strengths ───────────────────────────────────────── */
+.strengths-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  border: 1px solid var(--color-zinc-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.strength-item {
+  display: flex;
+  gap: var(--space-6);
+  padding: var(--space-10);
+  border-bottom: 1px solid var(--color-zinc-200);
+  border-right: 1px solid var(--color-zinc-200);
+  transition: background-color var(--transition-fast);
+}
+
+.strength-item:hover {
+  background-color: var(--color-zinc-50);
+}
+
+/* Remove bottom border from last row */
+.strength-item:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+/* Remove right border from right column */
+.strength-item:nth-child(even) {
+  border-right: none;
+}
+
+.strength-item__number {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  flex-shrink: 0;
+  padding-top: 3px;
+}
+
+.strength-item__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-zinc-900);
+  margin-bottom: var(--space-3);
+  line-height: var(--leading-snug);
+}
+
+.strength-item__desc {
+  font-size: var(--text-sm);
+  color: var(--color-zinc-500);
+  line-height: var(--leading-normal);
+}
+
+/* ── Industry list ────────────────────────────────────────── */
+.industry-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-zinc-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.industry-list-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--space-8);
+  border-bottom: 1px solid var(--color-zinc-200);
+  text-decoration: none;
+  background-color: var(--color-white);
+  transition: background-color var(--transition-fast);
+}
+
+.industry-list-item:last-child {
+  border-bottom: none;
+}
+
+.industry-list-item:hover {
+  background-color: var(--color-zinc-50);
+}
+
+.industry-list-item:hover .industry-list-item__arrow {
+  transform: translateX(4px);
+  color: var(--color-brand);
+}
+
+.industry-list-item__name {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-zinc-900);
+  min-width: 200px;
+  flex-shrink: 0;
+}
+
+.industry-list-item__desc {
+  font-size: var(--text-sm);
+  color: var(--color-zinc-500);
+  flex: 1;
+}
+
+.industry-list-item__arrow {
+  color: var(--color-zinc-400);
+  flex-shrink: 0;
+  transition: transform var(--transition-base), color var(--transition-base);
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .about-story__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+    margin-bottom: var(--space-16);
+  }
+
+  .about-story__left .h2 {
+    max-width: 100%;
+  }
+
+  .about-milestones {
+    flex-wrap: wrap;
+  }
+
+  .about-milestone {
+    flex: 0 0 calc(50% - 0px);
+    border-bottom: 1px solid var(--color-zinc-200);
+  }
+
+  .about-milestone:nth-child(even) {
+    border-right: none;
+  }
+
+  .about-milestone:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+
+  .strengths-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .strength-item:nth-child(even) {
+    border-right: none;
+  }
+
+  .strength-item:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--color-zinc-200);
+  }
+
+  .strength-item:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero--page {
+    min-height: 55vh;
+  }
+
+  .mv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-milestones {
+    flex-direction: column;
+  }
+
+  .about-milestone {
+    flex: none;
+    border-right: none;
+    border-bottom: 1px solid var(--color-zinc-200);
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .about-milestone:last-child {
+    border-bottom: none;
+  }
+
+  .industry-list-item {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .industry-list-item__name {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .industry-list-item__desc {
+    width: 100%;
+  }
+
+  .industry-list-item__arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .mv-card {
+    padding: var(--space-6);
+  }
+
+  .strength-item {
+    padding: var(--space-6);
+  }
+}

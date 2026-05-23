@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse -Path \"C:\\\\Users\\\\AdinathNanasahebSakh\\\\OneDrive - BEE LOGICAL SOFTWARE SOLUTIONS\\\\Desktop\\\\SupremeControls - Claude\")",
+      "Bash(Select-Object FullName)",
+      "Bash(Sort-Object -Property FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Out-String)"
+    ]
+  }
+}

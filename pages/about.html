@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Supreme Controls — Industrial automation and engineering company based in Pune, India. Over 15 years delivering PLC, SCADA, and electrical control panel solutions.">
+  <title>About Us | Supreme Controls</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700;800&family=Wix+Madefor+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/utilities.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/buttons.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/hero.css">
+  <link rel="stylesheet" href="../css/sections.css">
+  <link rel="stylesheet" href="../css/about.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <!-- CDN: GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- CDN: Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+
+<body data-transparent-nav="true">
+
+  <!-- Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════════════
+         1. HERO
+    ═══════════════════════════════════════════════════════ -->
+    <section class="hero hero--page" aria-label="About Supreme Controls">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=80"
+          alt="Supreme Controls engineering team at work"
+          class="hero__image"
+          loading="eager"
+          fetchpriority="high"
+          onerror="this.style.display='none'"
+        >
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__label">
+          <span class="hero__label-dot" aria-hidden="true"></span>
+          Est. 2009 — Pune, India
+        </div>
+
+        <h1 class="hero__heading display-lg display-lg--white">
+          <span class="hero-line-wrap"><span class="hero-line">Built on</span></span>
+          <span class="hero-line-wrap"><span class="hero-line">engineering.</span></span>
+        </h1>
+
+        <p class="hero__sub body-lg body-lg--white hero-sub">
+          Fifteen years of delivering automation systems, control panels,<br class="hero__br">
+          and engineering solutions that industrial operations depend on.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         2. COMPANY STORY
+    ═══════════════════════════════════════════════════════ -->
+    <section class="section about-story" aria-label="Company story">
+      <div class="container">
+        <div class="about-story__inner">
+
+          <div class="about-story__left" data-reveal="fade-right">
+            <span class="section-label">Our Story</span>
+            <h2 class="h2">From a single workshop to full-scale industrial engineering.</h2>
+          </div>
+
+          <div class="about-story__right" data-reveal="fade-left">
+            <p class="body-lg">
+              Supreme Controls was founded in 2009 in Pune with a focused purpose — to bring engineering precision to industrial automation. What began as a specialist control panel fabrication workshop has grown into a multi-discipline engineering firm serving manufacturing plants, infrastructure projects, and process industries across India.
+            </p>
+            <p class="body-base" style="margin-top: var(--space-6);">
+              Over fifteen years, we built deep capability in PLC programming, SCADA system design, electrical panel engineering, security systems, and smart infrastructure — accumulating experience across demanding industrial environments that require systems to perform reliably, continuously, and safely.
+            </p>
+            <p class="body-base" style="margin-top: var(--space-6);">
+              Today, our team of engineers and technicians manages projects from initial scoping through commissioning and post-handover support — delivering accountability at every stage and technical depth that complex projects require.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Milestone strip -->
+        <div class="about-milestones" data-stagger>
+          <div class="about-milestone">
+            <span class="about-milestone__year">2009</span>
+            <span class="about-milestone__label">Company founded in Pune</span>
+          </div>
+          <div class="about-milestone">
+            <span class="about-milestone__year">2012</span>
+            <span class="about-milestone__label">First large-scale PLC/SCADA deployment</span>
+          </div>
+          <div class="about-milestone">
+            <span class="about-milestone__year">2016</span>
+            <span class="about-milestone__label">Expanded to security &amp; smart infrastructure</span>
+          </div>
+          <div class="about-milestone">
+            <span class="about-milestone__year">2019</span>
+            <span class="about-milestone__label">100+ projects delivered milestone</span>
+          </div>
+          <div class="about-milestone">
+            <span class="about-milestone__year">2024</span>
+            <span class="about-milestone__label">200+ projects, 12+ industry sectors</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         3. MISSION & VISION
+    ═══════════════════════════════════════════════════════ -->
+    <section class="section section--surface" aria-label="Mission and vision">
+      <div class="container">
+
+        <div class="mv-grid" data-stagger>
+
+          <div class="mv-card">
+            <div class="mv-card__icon" aria-hidden="true">
+              <i data-lucide="target" width="24" height="24" aria-hidden="true"></i>
+            </div>
+            <h2 class="mv-card__heading">Mission</h2>
+            <p class="mv-card__text">
+              To deliver industrial automation and electrical engineering solutions with technical precision, reliable execution, and long-term accountability — enabling our clients to operate their plants and facilities with greater efficiency, safety, and confidence.
+            </p>
+          </div>
+
+          <div class="mv-card">
+            <div class="mv-card__icon" aria-hidden="true">
+              <i data-lucide="star" width="24" height="24" aria-hidden="true"></i>
+            </div>
+            <h2 class="mv-card__heading">Vision</h2>
+            <p class="mv-card__text">
+              To become the most trusted automation and control systems engineering partner for industrial clients across India — recognised for engineering quality, technical breadth, and a track record of projects delivered without compromise.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         4. CORE STRENGTHS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="section" aria-label="Core strengths">
+      <div class="container">
+
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-label">Our Strengths</span>
+          <h2 class="h2" style="margin-top: var(--space-4);">Engineering principles we don't compromise on.</h2>
+        </div>
+
+        <div class="strengths-grid" style="margin-top: var(--space-16);" data-stagger>
+
+          <div class="strength-item">
+            <span class="strength-item__number">01</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">Multi-Platform Technical Depth</h3>
+              <p class="strength-item__desc">
+                Our engineers hold hands-on experience across Siemens, Allen-Bradley, Schneider Electric, ABB, and Mitsubishi platforms. We select the right technology for each application — not the one most convenient to us.
+              </p>
+            </div>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-item__number">02</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">Custom-Engineered, Not Templated</h3>
+              <p class="strength-item__desc">
+                Every control panel, PLC programme, and system design begins from your specific process requirements and site conditions. We do not repurpose generic designs — each solution is engineered to your brief.
+              </p>
+            </div>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-item__number">03</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">Structured Project Execution</h3>
+              <p class="strength-item__desc">
+                Clear milestones, defined scope, transparent communication, and a single point of accountability from design through commissioning. Projects stay on schedule because we engineer the process as carefully as the system.
+              </p>
+            </div>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-item__number">04</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">Standards-Grade Build Quality</h3>
+              <p class="strength-item__desc">
+                All control panels are designed, fabricated, and tested to IEC and IS standards with complete documentation — single-line diagrams, panel GA drawings, wiring schedules, and operation manuals included as standard.
+              </p>
+            </div>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-item__number">05</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">End-to-End Service Capability</h3>
+              <p class="strength-item__desc">
+                From automation consultancy and system design to installation, commissioning, operator training, and post-handover support — one team, one contract, full accountability across the project lifecycle.
+              </p>
+            </div>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-item__number">06</span>
+            <div class="strength-item__body">
+              <h3 class="strength-item__title">Industrial Domain Experience</h3>
+              <p class="strength-item__desc">
+                Fifteen years working in manufacturing, process, infrastructure, automotive, and commercial sectors has built operational understanding that purely technical teams lack — we know what plants need because we've worked in them.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         5. INDUSTRIES OVERVIEW (SUMMARY)
+    ═══════════════════════════════════════════════════════ -->
+    <section class="section section--surface" aria-label="Industries we serve">
+      <div class="container">
+
+        <div class="section-header section-header--center" data-reveal="fade-up">
+          <span class="section-label">Industries</span>
+          <h2 class="h2" style="margin-top: var(--space-4);">Operational experience across key sectors.</h2>
+          <p class="body-lg" style="margin-top: var(--space-4);">
+            Cross-sector exposure that informs better system design decisions.
+          </p>
+        </div>
+
+        <div class="industry-list" data-stagger style="margin-top: var(--space-16);">
+
+          <a href="/pages/industries/manufacturing.html" class="industry-list-item">
+            <span class="industry-list-item__name">Manufacturing</span>
+            <span class="industry-list-item__desc">Automotive, FMCG, packaging, discrete and batch production</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+          <a href="/pages/industries/process-industries.html" class="industry-list-item">
+            <span class="industry-list-item__name">Process Industries</span>
+            <span class="industry-list-item__desc">Chemical, pharma, food processing, water treatment</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+          <a href="/pages/industries/infrastructure.html" class="industry-list-item">
+            <span class="industry-list-item__name">Infrastructure</span>
+            <span class="industry-list-item__desc">Power distribution, water utilities, transport, civil infrastructure</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+          <a href="/pages/industries/automotive.html" class="industry-list-item">
+            <span class="industry-list-item__name">Automotive</span>
+            <span class="industry-list-item__desc">Assembly lines, body shop automation, paint shop systems</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+          <a href="/pages/industries/agriculture.html" class="industry-list-item">
+            <span class="industry-list-item__name">Agriculture &amp; Agro-processing</span>
+            <span class="industry-list-item__desc">Irrigation automation, cold storage, grain processing systems</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+          <a href="/pages/industries/commercial-facilities.html" class="industry-list-item">
+            <span class="industry-list-item__name">Commercial Facilities</span>
+            <span class="industry-list-item__desc">Building automation, BMS, energy management, security systems</span>
+            <i data-lucide="arrow-right" class="industry-list-item__arrow" width="16" height="16" aria-hidden="true"></i>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         6. CONTACT CTA BANNER
+    ═══════════════════════════════════════════════════════ -->
+    <section class="cta-banner" aria-label="Start a project">
+      <div class="container">
+        <div class="cta-banner__inner" data-reveal="fade-up">
+          <div class="cta-banner__text">
+            <h2 class="h2 h2--white cta-banner__title">Ready to discuss your project?</h2>
+            <p class="cta-banner__desc">
+              Talk to our engineering team. We'll assess your requirements and outline the right solution.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary btn-lg">
+              Call Now
+              <i data-lucide="phone" width="16" height="16" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:info@supremecontrols.in" class="btn btn-white-outline btn-lg">Send an Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- JS -->
+  <script src="../js/component-loader.js"></script>
+  <script src="../js/navbar.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pcc-panels",
+    "title": "PCC Panels",
+    "fullTitle": "Power Control Centre Panels",
+    "shortDesc": "Main distribution panels engineered for reliable power control in large industrial and commercial facilities.",
+    "href": "pages/products/pcc-panels.html",
+    "image": "assets/images/products/pcc-panels.webp",
+    "icon": "assets/icons/products/pcc.svg"
+  },
+  {
+    "id": "mcc-panels",
+    "title": "MCC Panels",
+    "fullTitle": "Motor Control Centre Panels",
+    "shortDesc": "Centralised motor control solutions with intelligent protection, monitoring, and switching capabilities.",
+    "href": "pages/products/mcc-panels.html",
+    "image": "assets/images/products/mcc-panels.webp",
+    "icon": "assets/icons/products/mcc.svg"
+  },
+  {
+    "id": "apfc-panels",
+    "title": "APFC Panels",
+    "fullTitle": "Automatic Power Factor Correction Panels",
+    "shortDesc": "Automated capacitor bank systems that maintain optimal power factor and reduce energy losses.",
+    "href": "pages/products/apfc-panels.html",
+    "image": "assets/images/products/apfc-panels.webp",
+    "icon": "assets/icons/products/apfc.svg"
+  },
+  {
+    "id": "plc-panels",
+    "title": "PLC Panels",
+    "fullTitle": "PLC Control Panels",
+    "shortDesc": "Custom-engineered PLC panels built for precise process control, data acquisition, and system integration.",
+    "href": "pages/products/plc-panels.html",
+    "image": "assets/images/products/plc-panels.webp",
+    "icon": "assets/icons/products/plc.svg"
+  },
+  {
+    "id": "custom-panels",
+    "title": "Custom Control Panels",
+    "fullTitle": "Custom Control Panels",
+    "shortDesc": "Application-specific control panels designed and built to exact project requirements and site conditions.",
+    "href": "pages/products/custom-control-panels.html",
+    "image": "assets/images/products/custom-panels.webp",
+    "icon": "assets/icons/products/custom.svg"
+  }
+]
